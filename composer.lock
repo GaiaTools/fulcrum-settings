@@ -7520,16 +7520,16 @@
         },
         {
             "name": "nwidart/laravel-modules",
-            "version": "v13.4.0",
+            "version": "v13.6.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nWidart/laravel-modules.git",
-                "reference": "2a15565c2ecd989f7e9b3d2e4b00984c8d288939"
+                "reference": "599c5904a24078a6f2e51340243562b686414b25"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nWidart/laravel-modules/zipball/2a15565c2ecd989f7e9b3d2e4b00984c8d288939",
-                "reference": "2a15565c2ecd989f7e9b3d2e4b00984c8d288939",
+                "url": "https://api.github.com/repos/nWidart/laravel-modules/zipball/599c5904a24078a6f2e51340243562b686414b25",
+                "reference": "599c5904a24078a6f2e51340243562b686414b25",
                 "shasum": ""
             },
             "require": {
@@ -7544,7 +7544,7 @@
                 "laravel/framework": "^13.0",
                 "laravel/pint": "^1.16",
                 "mockery/mockery": "^1.6",
-                "nwidart/laravel-actuator": "^1.1",
+                "nwidart/laravel-actuator": "^1.5",
                 "orchestra/testbench": "^11.0",
                 "phpunit/phpunit": "^12.0|^13.0",
                 "spatie/phpunit-snapshot-assertions": "^5.0"
@@ -7596,7 +7596,7 @@
             ],
             "support": {
                 "issues": "https://github.com/nWidart/laravel-modules/issues",
-                "source": "https://github.com/nWidart/laravel-modules/tree/v13.4.0"
+                "source": "https://github.com/nWidart/laravel-modules/tree/v13.6.0"
             },
             "funding": [
                 {
@@ -7608,7 +7608,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-23T08:46:13+00:00"
+            "time": "2026-11-26T19:48:10+00:00"
         },
         {
             "name": "orchestra/canvas",
